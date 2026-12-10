@@ -2,7 +2,7 @@
 set -euo pipefail
 
 UUID=opencode-go-limits
-SRC="$(cd "$(dirname "$0")" && pwd)/$UUID"
+SRC="$(cd "$(dirname "$0")" && pwd)"
 DEST="$HOME/.local/share/gnome-shell/extensions/$UUID"
 
 mkdir -p "$(dirname "$DEST")"
