@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.opencode-go-limits"
+          path="/org/gnome/shell/extensions/opencode-go-limits/">
+    <key name="refresh-interval" type="u">
+      <default>300</default>
+      <summary>Refresh interval</summary>
+      <description>Seconds between usage refreshes.</description>
+      <range min="60" max="3600"/>
+    </key>
+    <key name="panel-display" type="s">
+      <default>'all'</default>
+      <summary>Panel display</summary>
+      <description>Which usage windows to show in the top bar.</description>
+      <choices>
+        <choice value="all"/>
+        <choice value="highest"/>
+      </choices>
+    </key>
+  </schema>
+</schemalist>

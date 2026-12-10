@@ -1,0 +1,91 @@
+.oc-panel {
+    spacing: 6px;
+}
+
+.oc-logo {
+    margin-right: 1px;
+}
+
+.oc-logo-text {
+    font-weight: 700;
+    opacity: 0.8;
+}
+
+.oc-pair {
+    spacing: 3px;
+}
+
+.oc-period {
+    opacity: 0.55;
+    font-size: 0.9em;
+}
+
+.oc-value {
+    font-weight: 600;
+    font-feature-settings: "tnum";
+}
+
+.oc-sep {
+    opacity: 0.3;
+}
+
+.oc-header-item {
+    padding-bottom: 4px;
+}
+
+.oc-header {
+    spacing: 10px;
+}
+
+.oc-header-titles {
+    spacing: 2px;
+}
+
+.oc-header-title {
+    font-weight: 700;
+}
+
+.oc-header-sub {
+    opacity: 0.6;
+    font-size: 0.9em;
+}
+
+.oc-meter-item {
+    padding: 7px 16px;
+}
+
+.oc-meter {
+    spacing: 5px;
+    min-width: 300px;
+}
+
+.oc-meter-name {
+    font-weight: 600;
+}
+
+.oc-meter-percent {
+    font-weight: 700;
+    font-feature-settings: "tnum";
+}
+
+.oc-meter-detail {
+    opacity: 0.6;
+    font-size: 0.9em;
+}
+
+.oc-meter-bar {
+    height: 6px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
+.oc-status {
+    opacity: 0.6;
+    font-size: 0.9em;
+}
+
+.oc-section {
+    opacity: 0.6;
+    font-weight: 600;
+    font-size: 0.9em;
+}

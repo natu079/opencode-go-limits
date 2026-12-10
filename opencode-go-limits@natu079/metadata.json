@@ -1,0 +1,9 @@
+{
+  "uuid": "opencode-go-limits@natu079",
+  "name": "OpenCode Go Limits",
+  "description": "Unofficial GNOME Shell extension that shows OpenCode Go usage in the top bar.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.opencode-go-limits",
+  "version": 4,
+  "url": "https://github.com/natu079/opencode-go-limits"
+}
