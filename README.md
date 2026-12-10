@@ -11,6 +11,10 @@ GNOME Shell のトップバー左側（Activities の隣）に、OpenCode Go の
 
 *トップバー左側（Activities の隣）に表示*
 
+![ポップアップメニュー](docs/menu.png)
+
+*ポップアップメニュー（横向き棒グラフ）*
+
 パネルのアイコンをクリックすると、本家コンソール風の横向き棒グラフで
 各ウィンドウの使用率・残り・リセット日時を表示します。
 
@@ -60,7 +64,7 @@ Wayland では実行中の GNOME Shell に新しい拡張を読み込ませら�
 CLI から変更する場合（拡張のローカルスキーマを指定）:
 
 ```bash
-SCHEMA_DIR="$HOME/.local/share/gnome-shell/extensions/opencode-go-limits@natu079/schemas"
+SCHEMA_DIR="$HOME/.local/share/gnome-shell/extensions/opencode-go-limits/schemas"
 
 # 更新頻度（秒）
 GSETTINGS_SCHEMA_DIR="$SCHEMA_DIR" \
@@ -93,8 +97,8 @@ OpenCode Go のアカウントが必須で、レビュー時に同じ環境を�
 ## アンインストール
 
 ```bash
-gnome-extensions disable opencode-go-limits@natu079
-rm ~/.local/share/gnome-shell/extensions/opencode-go-limits@natu079
+gnome-extensions disable opencode-go-limits
+rm ~/.local/share/gnome-shell/extensions/opencode-go-limits
 ```
 
 ## メモ
