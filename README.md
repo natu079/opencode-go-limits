@@ -3,7 +3,7 @@
 リポジトリ: <https://github.com/natu079/opencode-go-limits>
 
 GNOME Shell のトップバー左側（Activities の隣）に、OpenCode Go の
-5時間 / 週間 / 月間の使用率を表示する非公式の個人用拡張です。
+5時間 / 週間 / 月間の使用率を表示する非公式の GNOME Shell 拡張です。
 
 ## スクリーンショット
 
@@ -89,10 +89,9 @@ GSETTINGS_SCHEMA_DIR="$SCHEMA_DIR" \
 
 ## 公開について
 
-GitHub では公開しています。extensions.gnome.org への投稿は、`opencode` CLI と
-OpenCode Go のアカウントが必須で、レビュー時に同じ環境を用意してもらうのが
-難しいため、現状は難しい可能性があります。必要ならデモモード付きの投稿用
-ビルドを用意できます。
+本拡張は GitHub で公開しています。extensions.gnome.org への投稿には
+`opencode` CLI と OpenCode Go のアカウントが必要で、レビュー環境での
+動作確認が難しいため、現状は GitHub での配布を想定しています。
 
 ## アンインストール
 
